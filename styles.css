@@ -1,0 +1,80 @@
+body{
+  font-family: Arial;
+  background:#eef2f5;
+}
+
+.formato{
+  width:900px;
+  margin:auto;
+  background:white;
+  padding:20px;
+  border-radius:10px;
+}
+
+.header{
+  display:flex;
+  align-items:center;
+  border-bottom:3px solid #003366;
+  padding-bottom:10px;
+}
+
+.logo{
+  width:90px;
+  margin-right:15px;
+}
+.header-text{
+  font-size:18px;
+  font-weight:bold;
+}
+
+
+.tabs{
+  margin-top:15px;
+}
+
+.tab{
+  padding:10px 20px;
+  background:#ddd;
+  border:none;
+  cursor:pointer;
+}
+
+.tab.active{
+  background:#003366;
+  color:white;
+}
+
+.tab-content{
+  display:none;
+  margin-top:20px;
+}
+
+.tab-content.active{
+  display:block;
+}
+
+input, textarea{
+  width:100%;
+  padding:8px;
+  margin-top:10px;
+}
+
+canvas{
+  width:300px;
+  height:120px;
+  border-bottom:2px solid black;
+  margin-top:10px;
+}
+
+button{
+  background:#003366;
+  color:white;
+  padding:12px;
+  border:none;
+  margin-top:15px;
+  cursor:pointer;
+}
+
+
+
+

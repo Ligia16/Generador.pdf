@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Sistema de Formatos</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="formato">
+
+  <div class="header">
+    <img src="assets/logo.png" class="logo">
+    <div>
+      <h2>Sistema Digital de Formularios con Generacion Automatica de PDF</h2>
+      <p> Departamento de Proyectos</p>
+    </div>
+  </div>
+
+  <div class="tabs">
+    <button class="tab active" onclick="mostrarTab('frm060')">FRM-GTEC-060</button>
+    <button class="tab" onclick="mostrarTab('inspeccion')">Inspección</button>
+    <button class="tab" onclick="mostrarTab('mantenimiento')">Mantenimiento</button>
+    <button class="tab" onclick="mostrarTab('Formulario+')">Formulario+</button>
+
+
+  </div>
+
+  <!-- FORMATO 1 -->
+  <div id="frm060" class="tab-content active">
+    <h3>FRM-GTEC-060 – Informe de Actividades</h3>
+
+    <input id="contrato" placeholder="Contrato">
+    <input id="area" placeholder="Área">
+    <input id="oc" placeholder="Orden de servicio">
+    <input id="supervisor" placeholder="Supervisor">
+    <textarea id="actividad" placeholder="Actividad realizada"></textarea>
+
+    <h4>Firma Supervisor</h4>
+    <canvas id="firmaSupervisor"></canvas>
+    <input id="nombreSupervisor" placeholder="Nombre">
+    <input id="cargoSupervisor" placeholder="Cargo">
+
+    <button onclick="generarFrm060()">Generar PDF</button>
+  </div>
+
+  <!-- FORMATO 2 -->
+  <div id="inspeccion" class="tab-content">
+    <h3>Formato de Inspección</h3>
+
+    <input id="inspector" placeholder="Inspector">
+    <textarea id="hallazgos" placeholder="Hallazgos"></textarea>
+
+    <h4>Firma Inspector</h4>
+    <canvas id="firmaInspector"></canvas>
+    <input id="nombreInspector" placeholder="Nombre">
+    <input id="cargoInspector" placeholder="Cargo">
+
+    <button onclick="generarInspeccion()">Generar PDF</button>
+  </div>
+
+  <div id="mantenimiento" class="tab-content">
+  <h3>Formato de Mantenimiento</h3>
+
+  <input id="equipo" placeholder="Equipo">
+  <input id="tecnico" placeholder="Técnico">
+  <textarea id="trabajo" placeholder="Trabajo realizado"></textarea>
+
+  <h4>Firma Técnico</h4>
+  <canvas id="firmaTecnico"></canvas>
+  <input id="nombreTecnico" placeholder="Nombre">
+  <input id="cargoTecnico" placeholder="Cargo">
+
+  <button onclick="generarMantenimiento()">Generar PDF</button>
+</div>
+
+  <div id="Formulario+" class="tab-content">
+    <h3>Formulario+</h3>
+
+    <input id="campo1" placeholder="Campo 1">
+    <input id="campo2" placeholder="Campo 2">
+    <textarea id="descripcion" placeholder="Descripción"></textarea>
+
+    <h4>Firma Responsable</h4>
+    <canvas id="firmaResponsable"></canvas>
+    <input id="nombreResponsable" placeholder="Nombre">
+    <input id="cargoResponsable" placeholder="Cargo">
+
+    <button onclick="generarFormularioMas()">Generar PDF</button>
+  </div>
+
+
+</div>
+
+<script src="libs/jspdf.umd.min.js"></script>
+<script src="libs/jspdf-autotable.min.js"></script>
+<script src="firma/signature_pad.min.js"></script>
+<script src="script.js"></script>
+<script src="pdfGenerator.js"></script>
+
+</body>
+</html>
